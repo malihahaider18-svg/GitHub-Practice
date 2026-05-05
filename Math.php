@@ -6,6 +6,7 @@ function addnum($firstNum, $secondNum){
 
 }
 
-echo addnum(2, 4);
+echo addnum(7, 3);
+echo addnum(8, 6);
 
 ?>
